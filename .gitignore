@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Backup files
+*.bak_enhance_*
+
+# Test artifacts
+_test_*
+_t_*
+_js_*
